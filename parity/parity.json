@@ -3,7 +3,7 @@
   "upstream": "big.js@7.0.1",
   "upstreamEcosystem": "node",
   "upstreamTool": "Node v22.6.0",
-  "goModule": "github.com/malcolmston/bigjs",
+  "goModule": "goported.com/bigjs",
   "cases": 236,
   "match": 236,
   "mismatch": 0,

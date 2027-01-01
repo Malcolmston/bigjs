@@ -1,3 +1,3 @@
-module github.com/malcolmston/bigjs
+module goported.com/bigjs
 
 go 1.24.0

@@ -3,7 +3,7 @@
 Immutable finite decimal arithmetic and rounding. Independent Go implementation of a scoped subset of [big.js](https://github.com/MikeMcl/big.js), compared against the published upstream release 7.0.1.
 
 ```sh
-go get github.com/malcolmston/bigjs@v0.1.0
+go get goported.com/bigjs@v0.2.0
 go run ./examples
 ```
 
